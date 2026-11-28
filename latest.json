@@ -1,8 +1,8 @@
 {
-  "versionName": "2.1.4",
-  "versionCode": 64,
-  "apkUrl": "https://raw.githubusercontent.com/maksimlevchenko329-creator/LeMur-Keyboard-Releases/main/LeMur-Keyboard-2.1.4.apk",
-  "apkSizeBytes": 3251890,
-  "sha256": "a6a3e8c71fdbeba1ac957bc29cfc13c4f37f8c0a9f40cd433fcb1d0971f8e245",
-  "releaseNotes": "LeMur Keyboard 2.1.4\n\n- Индикатор загрузки обновления заменён на горизонтальную полосу с реальным прогрессом DownloadManager.\n- Во время загрузки отображаются процент и объём полученных данных.\n- Через 15 секунд надпись кнопки меняется на «УСТАНОВИТЬ», даже если загрузка ещё продолжается.\n- Установка остаётся заблокированной до полного получения APK и проверки SHA-256 и версии пакета.\n- Прогресс загрузки восстанавливается при повторном открытии окна обновления."
+  "versionName": "2.1.5",
+  "versionCode": 65,
+  "apkUrl": "https://raw.githubusercontent.com/maksimlevchenko329-creator/LeMur-Keyboard-Releases/main/LeMur-Keyboard-2.1.5.apk",
+  "apkSizeBytes": 3251894,
+  "sha256": "f1597dad0ed9a06dd47082bd88fe9e14d09d07d69aca771c6c82e6a3f3d95625",
+  "releaseNotes": "LeMur Keyboard 2.1.5\n\n- Добавлены автоматические JVM regression-тесты для PhraseStore: начальные категории, резервное копирование и восстановление, избранное, проверка некорректного импорта, сохранение повреждённых исходных данных и глобальные идентификаторы фраз.\n- CI теперь запускает testDebugUnitTest перед сборкой APK.\n- Проверка обновлений гарантированно закрывает HttpURLConnection как при успешном чтении, так и при сетевой или JSON-ошибке.\n- Внутренняя версия повышена до versionCode 65."
 }
