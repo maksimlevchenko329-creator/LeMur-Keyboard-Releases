@@ -1,8 +1,8 @@
 {
-  "versionName": "2.1.0",
-  "versionCode": 60,
-  "apkUrl": "https://raw.githubusercontent.com/maksimlevchenko329-creator/LeMur-Keyboard-Releases/main/LeMur-Keyboard-2.1.0.apk",
-  "apkSizeBytes": 3249694,
-  "sha256": "4c91c9626078ebab41fa274e1c7d93098ebc7381db2fa9ba7f8fe25da34e0ad6",
-  "releaseNotes": "LeMur Keyboard 2.1.0\n\n- Подключены отдельные Discord-каналы для предложений и обращений в поддержку.\n- Отправка форм выполняется напрямую через Discord Webhook.\n- Добавлена обязательная проверка настройки обоих каналов перед публикацией релизной сборки.\n- Исправлена проверка опубликованного описания обновления: серверные метаданные сверяются с исходным файлом."
+  "versionName": "2.1.1",
+  "versionCode": 61,
+  "apkUrl": "https://raw.githubusercontent.com/maksimlevchenko329-creator/LeMur-Keyboard-Releases/main/LeMur-Keyboard-2.1.1.apk",
+  "apkSizeBytes": 3249690,
+  "sha256": "423273237b8fc9110ea3c49121ad7350cad0aef31eb1e8107406869984c0f013",
+  "releaseNotes": "LeMur Keyboard 2.1.1\n\n- Добавлен видимый индикатор загрузки обновления.\n- Кнопка установки появляется только после завершения загрузки и проверки APK.\n- Убрана преждевременная проверка файла через фиксированную задержку."
 }
