@@ -1,8 +1,8 @@
 {
-  "versionName": "2.1.1",
-  "versionCode": 61,
-  "apkUrl": "https://raw.githubusercontent.com/maksimlevchenko329-creator/LeMur-Keyboard-Releases/main/LeMur-Keyboard-2.1.1.apk",
-  "apkSizeBytes": 3249690,
-  "sha256": "423273237b8fc9110ea3c49121ad7350cad0aef31eb1e8107406869984c0f013",
-  "releaseNotes": "LeMur Keyboard 2.1.1\n\n- Добавлен видимый индикатор загрузки обновления.\n- Кнопка установки появляется только после завершения загрузки и проверки APK.\n- Убрана преждевременная проверка файла через фиксированную задержку."
+  "versionName": "2.1.2",
+  "versionCode": 62,
+  "apkUrl": "https://raw.githubusercontent.com/maksimlevchenko329-creator/LeMur-Keyboard-Releases/main/LeMur-Keyboard-2.1.2.apk",
+  "apkSizeBytes": 3249810,
+  "sha256": "1c06fa42cc48e81677bb7d753e65684904710e1d6efcaf3a346cb44ecb71d124",
+  "releaseNotes": "LeMur Keyboard 2.1.2\n\n- Индикатор загрузки сохраняется при повторном открытии окна обновления.\n- Повторная загрузка не запускается, если APK уже загружается.\n- Кнопка установки появляется только после завершения загрузки и проверки APK."
 }
