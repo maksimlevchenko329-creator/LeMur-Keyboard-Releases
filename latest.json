@@ -3,6 +3,6 @@
   "versionCode": 66,
   "apkUrl": "https://raw.githubusercontent.com/maksimlevchenko329-creator/LeMur-Keyboard-Releases/main/LeMur-Keyboard-2.1.6.apk",
   "apkSizeBytes": 8563246,
-  "sha256": "578030235bd4ec021310b2c66ab60fb6732af67c21b8b4cf55e75926e6d42064",
+  "sha256": "478be80bd16a50bcb9f5b3b05530a85d215c575d460bfd4a11c9caa243bbe9f1",
   "releaseNotes": "LeMur Keyboard 2.1.6\n\n- Для всех основных строк раздела «Настройки» добавлены подготовленные фирменные изображения вместо текстовых символов.\n- Используются отдельные изображения для включения клавиатуры, выбора клавиатуры, персонализации, уведомлений, справки, проверки обновлений и раздела «О приложении».\n- Внутренняя версия повышена до versionCode 66."
 }
