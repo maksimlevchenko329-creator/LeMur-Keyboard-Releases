@@ -2,7 +2,7 @@
   "versionName": "2.1.2",
   "versionCode": 62,
   "apkUrl": "https://raw.githubusercontent.com/maksimlevchenko329-creator/LeMur-Keyboard-Releases/main/LeMur-Keyboard-2.1.2.apk",
-  "apkSizeBytes": 3249810,
-  "sha256": "1c06fa42cc48e81677bb7d753e65684904710e1d6efcaf3a346cb44ecb71d124",
+  "apkSizeBytes": 3249670,
+  "sha256": "67f39615f871b8662a5390e199fe3a266d9d38eb6c7134bcb4ce80ddb9dfc233",
   "releaseNotes": "LeMur Keyboard 2.1.2\n\n- Индикатор загрузки сохраняется при повторном открытии окна обновления.\n- Повторная загрузка не запускается, если APK уже загружается.\n- Кнопка установки появляется только после завершения загрузки и проверки APK."
 }
