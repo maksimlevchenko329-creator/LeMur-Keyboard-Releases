@@ -1,8 +1,8 @@
 {
-  "versionName": "2.1.2",
-  "versionCode": 62,
-  "apkUrl": "https://raw.githubusercontent.com/maksimlevchenko329-creator/LeMur-Keyboard-Releases/main/LeMur-Keyboard-2.1.2.apk",
-  "apkSizeBytes": 3249670,
-  "sha256": "67f39615f871b8662a5390e199fe3a266d9d38eb6c7134bcb4ce80ddb9dfc233",
-  "releaseNotes": "LeMur Keyboard 2.1.2\n\n- Индикатор загрузки сохраняется при повторном открытии окна обновления.\n- Повторная загрузка не запускается, если APK уже загружается.\n- Кнопка установки появляется только после завершения загрузки и проверки APK."
+  "versionName": "2.1.3",
+  "versionCode": 63,
+  "apkUrl": "https://raw.githubusercontent.com/maksimlevchenko329-creator/LeMur-Keyboard-Releases/main/LeMur-Keyboard-2.1.3.apk",
+  "apkSizeBytes": 3249722,
+  "sha256": "65831ae9ae04fe59a096f505c2489dd6a5804e58456174d5c802ab87e5cbe6ef",
+  "releaseNotes": "LeMur Keyboard 2.1.3\n\n- Полностью согласована цветовая палитра клавиатуры для всех тем.\n- Midnight Gold: графитовые поверхности и золотые акценты.\n- Ocean Blue: глубокие синие поверхности и голубые акценты.\n- Emerald: тёмно-зелёные поверхности и мятные акценты.\n- Lavender: сливово-фиолетовые поверхности и лавандовые акценты.\n- Светлая: светлые клавиши, тёмная типографика и синие акценты.\n- Исправлены цвета клавиш, подсказок, редакторов и элементов выбора символов.\n- Добавлена безопасная обработка неизвестного идентификатора темы."
 }
