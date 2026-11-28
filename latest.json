@@ -1,8 +1,8 @@
 {
-  "versionName": "2.1.5",
-  "versionCode": 65,
-  "apkUrl": "https://raw.githubusercontent.com/maksimlevchenko329-creator/LeMur-Keyboard-Releases/main/LeMur-Keyboard-2.1.5.apk",
-  "apkSizeBytes": 3251894,
-  "sha256": "2178ff52a3bc1c1c5d6aed65203e2c160262905f221fa549cdedb7aeba3d83f9",
-  "releaseNotes": "LeMur Keyboard 2.1.5\n\n- Добавлены автоматические JVM regression-тесты для PhraseStore: начальные категории, резервное копирование и восстановление, избранное, проверка некорректного импорта, сохранение повреждённых исходных данных и глобальные идентификаторы фраз.\n- CI теперь запускает testDebugUnitTest перед сборкой APK.\n- Проверка обновлений гарантированно закрывает HttpURLConnection как при успешном чтении, так и при сетевой или JSON-ошибке.\n- Внутренняя версия повышена до versionCode 65."
+  "versionName": "2.1.6",
+  "versionCode": 66,
+  "apkUrl": "https://raw.githubusercontent.com/maksimlevchenko329-creator/LeMur-Keyboard-Releases/main/LeMur-Keyboard-2.1.6.apk",
+  "apkSizeBytes": 8563246,
+  "sha256": "578030235bd4ec021310b2c66ab60fb6732af67c21b8b4cf55e75926e6d42064",
+  "releaseNotes": "LeMur Keyboard 2.1.6\n\n- Для всех основных строк раздела «Настройки» добавлены подготовленные фирменные изображения вместо текстовых символов.\n- Используются отдельные изображения для включения клавиатуры, выбора клавиатуры, персонализации, уведомлений, справки, проверки обновлений и раздела «О приложении».\n- Внутренняя версия повышена до versionCode 66."
 }
