@@ -1,8 +1,8 @@
 {
-  "versionName": "2.3.3",
-  "versionCode": 73,
-  "apkUrl": "https://raw.githubusercontent.com/maksimlevchenko329-creator/LeMur-Keyboard-Releases/main/LeMur-Keyboard-2.3.3.apk",
-  "apkSizeBytes": 20347634,
-  "sha256": "00eafddb0f8b53aec6a0b619acca0482844ec011250c60680845221c504e4de5",
-  "releaseNotes": "LeMur Keyboard 2.3.3\n\n- Исправлена светлая тема приложения: панели, формы, редакторы и диалоговые окна теперь используют светлую палитру."
+  "versionName": "2.4.0",
+  "versionCode": 74,
+  "apkUrl": "https://raw.githubusercontent.com/maksimlevchenko329-creator/LeMur-Keyboard-Releases/main/LeMur-Keyboard-2.4.0.apk",
+  "apkSizeBytes": 20350694,
+  "sha256": "8983fcc05ef7deb9312fe3fb928251f25ca22ffbbc08eae08893c2ace738b77d",
+  "releaseNotes": "LeMur Keyboard 2.4.0\n\n- Переработана установка экранных меток ver/gor: выбор создаёт уведомление, а кнопка открывает перемещаемую метку поверх текущего приложения.\n- Метку можно разместить прямо в игре или другом приложении и сохранить отдельную координату для вертикального и горизонтального режимов.\n- Суффиксы ver и gor добавлены ко всем командам отправки write, включая отправку фраз, категорий, повторов и произвольного текста."
 }
