@@ -1,8 +1,8 @@
 {
-  "versionName": "2.3.0",
-  "versionCode": 70,
-  "apkUrl": "https://raw.githubusercontent.com/maksimlevchenko329-creator/LeMur-Keyboard-Releases/main/LeMur-Keyboard-2.3.0.apk",
-  "apkSizeBytes": 20347546,
-  "sha256": "46ff2bb0a1905504e5344bcaa41453760a0285ae7788361ed62a6898e2d4a908",
-  "releaseNotes": "LeMur Keyboard 2.3.0\n\n- Добавлен центр уведомлений с историей системных сообщений, новостей и ошибок.\n- Добавлена синхронизация новостей из публичного файла news.json в репозитории обновлений.\n- Добавлен счётчик непрочитанных уведомлений и отметка NEW.\n- Добавлена отправка сведений об ошибке в службу поддержки.\n- Добавлены экранные метки ver/gor с независимыми координатами для вертикальной и горизонтальной ориентации.\n- Добавлена команда write K2 int=3 gor и аналогичная ver с ограничением в 5 повторных попыток.\n- Для автоматических нажатий требуется отдельное явное включение службы специальных возможностей Android.\n- Внутренняя версия повышена до versionCode 70."
+  "versionName": "2.3.1",
+  "versionCode": 71,
+  "apkUrl": "https://raw.githubusercontent.com/maksimlevchenko329-creator/LeMur-Keyboard-Releases/main/LeMur-Keyboard-2.3.1.apk",
+  "apkSizeBytes": 20347542,
+  "sha256": "6c5c265d94bbf2006b793b90c012fc9538360167d08fa5f1bba431855becdf2c",
+  "releaseNotes": "LeMur Keyboard 2.3.1\n\n- Раздел настроек экранных меток переименован в «Экранные метки».\n- Для раздела и настроек ver/gor подключены отдельные фирменные изображения.\n- Обновлены визуальные элементы страницы настройки экранных меток.\n- Внутренняя версия повышена до versionCode 71."
 }
