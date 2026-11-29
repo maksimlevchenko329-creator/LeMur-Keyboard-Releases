@@ -1,8 +1,8 @@
 {
-  "versionName": "2.3.1",
-  "versionCode": 71,
-  "apkUrl": "https://raw.githubusercontent.com/maksimlevchenko329-creator/LeMur-Keyboard-Releases/main/LeMur-Keyboard-2.3.1.apk",
-  "apkSizeBytes": 20347542,
-  "sha256": "6c5c265d94bbf2006b793b90c012fc9538360167d08fa5f1bba431855becdf2c",
-  "releaseNotes": "LeMur Keyboard 2.3.1\n\n- Раздел настроек экранных меток переименован в «Экранные метки».\n- Для раздела и настроек ver/gor подключены отдельные фирменные изображения.\n- Обновлены визуальные элементы страницы настройки экранных меток.\n- Внутренняя версия повышена до versionCode 71."
+  "versionName": "2.3.2",
+  "versionCode": 72,
+  "apkUrl": "https://raw.githubusercontent.com/maksimlevchenko329-creator/LeMur-Keyboard-Releases/main/LeMur-Keyboard-2.3.2.apk",
+  "apkSizeBytes": 20347442,
+  "sha256": "1560d0d4050ca5660073bdd282925a966b869a57a28fa493a600f4c20186ce2f",
+  "releaseNotes": "LeMur Keyboard 2.3.2\n\n- Исправление ошибок.\n- Исправлена вставка текста командой write 'текст': теперь текст отправляется в активное поле ввода приложения, а не в поле командной строки."
 }
